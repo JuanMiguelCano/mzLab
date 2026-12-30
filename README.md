@@ -2,6 +2,8 @@
 
 Cuadernos de pruebas de metabolómica por LC-MS, en Jupyter con kernel de R. Lo que funcione aquí pasará después, limpio, a mzSuite.
 
+![Resumen del flujo y de los resultados de ST001199](figuras/flujo_ST001199.png)
+
 ## Datos
 
 Curso diurno de *Synechocystis* sp. PCC 6803 (Werner et al. 2019, doi:10.1111/tpj.14320), en Metabolomics Workbench, estudios ST001195 a ST001199. Se empieza por ST001199: LC-MS no dirigida de la fase no polar en un Q-TOF.
@@ -21,9 +23,10 @@ Los datos se guardan en `datos/`, que no se sube al repositorio.
 | `07_features_ST001199.ipynb` | Alineamiento con los QC, correspondencia entre inyecciones y relleno de huecos: primera matriz de features | Ejecutado: 13 182 features x 85 inyecciones; huecos del 65 % al 1,7 % tras el relleno |
 | `08_control_calidad_ST001199.ipynb` | Filtro de presencia en los QC, corrección de la deriva solo donde mejora (recta o LOESS, evaluadas dejando un QC fuera) y filtro de CV | Ejecutado: 13 182 → 2870 → 2435 features; se corrigen 980 (574 LOESS, 406 recta) |
 | `09_limpieza_ST001199.ipynb` | Contaminantes probables (series de siliconas, masas conocidas) y agrupación de isótopos, aductos y dímeros en compuestos | Ejecutado: 2435 features → 1331 compuestos → 1153 sin contaminantes probables |
-| `10_ciclo_ST001199.ipynb` | Señal por muestra, normalización, PCA, compuestos que cambian (ANOVA) y que oscilan (cosinor), hora del máximo; contaminantes como control negativo | Ejecutado: 460 compuestos cambian entre tiempos y 407 se ajustan a una onda de 24 h; los contaminantes probables no son planos |
-| `11_anotacion_ST001199.ipynb` | Anotación por masa exacta frente a lípidos de membrana, pigmentos y quinonas esperados; apoyo por varios aductos y por orden de elución; estimación de coincidencias casuales | Probado solo con una tabla sintética |
-| `12_predecir_hora_ST001199.ipynb` | Predicción de la hora con regresión ridge, validada con réplica excluida y con tiempo excluido, y tres controles | Probado solo con una matriz sintética |
+| `10_ciclo_ST001199.ipynb` | Señal por muestra, normalización, PCA, compuestos que cambian (ANOVA) y que oscilan (cosinor), hora del máximo; contaminantes como control negativo | Ejecutado: 407 de 1153 compuestos con ritmo de 24 h (35 %); 12 % en los contaminantes probables |
+| `11_anotacion_ST001199.ipynb` | Anotación por masa exacta frente a lípidos de membrana, pigmentos y quinonas esperados; apoyo por varios aductos y por orden de elución; estimación de coincidencias casuales | Ejecutado: 152 compuestos con candidato, 6 apoyados por dos aductos (MGDG); 62 % de los MGDG anotados son rítmicos |
+| `12_predecir_hora_ST001199.ipynb` | Predicción de la hora con regresión ridge, validada con réplica excluida y con tiempo excluido, y tres controles | Ejecutado: error mediano de 0,76 h (réplica excluida) y 0,81 h (tiempo excluido); 3,67 h con las horas barajadas |
+| `13_proyecto_PR000807.ipynb` | Baja las fichas de los otros cuatro estudios del proyecto (ST001195 a ST001198) y compara técnica, muestras y tiempos | Probado con las fichas reales de ST001195 a ST001198; pendiente de ejecutar con la de ST001199 |
 
 ## Puesta en marcha
 
