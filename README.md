@@ -21,7 +21,9 @@ Los datos se guardan en `datos/`, que no se sube al repositorio.
 | `07_features_ST001199.ipynb` | Alineamiento con los QC, correspondencia entre inyecciones y relleno de huecos: primera matriz de features | Ejecutado: 13 182 features x 85 inyecciones; huecos del 65 % al 1,7 % tras el relleno |
 | `08_control_calidad_ST001199.ipynb` | Filtro de presencia en los QC, corrección de la deriva solo donde mejora (recta o LOESS, evaluadas dejando un QC fuera) y filtro de CV | Ejecutado: 13 182 → 2870 → 2435 features; se corrigen 980 (574 LOESS, 406 recta) |
 | `09_limpieza_ST001199.ipynb` | Contaminantes probables (series de siliconas, masas conocidas) y agrupación de isótopos, aductos y dímeros en compuestos | Ejecutado: 2435 features → 1331 compuestos → 1153 sin contaminantes probables |
-| `10_ciclo_ST001199.ipynb` | Señal por muestra, normalización, PCA, compuestos que cambian (ANOVA) y que oscilan (cosinor), hora del máximo; contaminantes como control negativo | Probado solo con una matriz sintética |
+| `10_ciclo_ST001199.ipynb` | Señal por muestra, normalización, PCA, compuestos que cambian (ANOVA) y que oscilan (cosinor), hora del máximo; contaminantes como control negativo | Ejecutado: 460 compuestos cambian entre tiempos y 407 se ajustan a una onda de 24 h; los contaminantes probables no son planos |
+| `11_anotacion_ST001199.ipynb` | Anotación por masa exacta frente a lípidos de membrana, pigmentos y quinonas esperados; apoyo por varios aductos y por orden de elución; estimación de coincidencias casuales | Probado solo con una tabla sintética |
+| `12_predecir_hora_ST001199.ipynb` | Predicción de la hora con regresión ridge, validada con réplica excluida y con tiempo excluido, y tres controles | Probado solo con una matriz sintética |
 
 ## Puesta en marcha
 
