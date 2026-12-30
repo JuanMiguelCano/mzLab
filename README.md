@@ -20,7 +20,8 @@ Los datos se guardan en `datos/`, que no se sube al repositorio.
 | `06_picos_85_ST001199.ipynb` | centWave en las 85 inyecciones, fusión de picos partidos, picos y señal de los QC a lo largo de la secuencia | Ejecutado: 506 702 picos en 63 min; iones de referencia en 85 de 85; los QC pierden un 15 % de señal |
 | `07_features_ST001199.ipynb` | Alineamiento con los QC, correspondencia entre inyecciones y relleno de huecos: primera matriz de features | Ejecutado: 13 182 features x 85 inyecciones; huecos del 65 % al 1,7 % tras el relleno |
 | `08_control_calidad_ST001199.ipynb` | Filtro de presencia en los QC, corrección de la deriva solo donde mejora (recta o LOESS, evaluadas dejando un QC fuera) y filtro de CV | Ejecutado: 13 182 → 2870 → 2435 features; se corrigen 980 (574 LOESS, 406 recta) |
-| `09_limpieza_ST001199.ipynb` | Contaminantes probables (series de siliconas, masas conocidas) y agrupación de isótopos, aductos y dímeros en compuestos | Probado solo con una matriz sintética |
+| `09_limpieza_ST001199.ipynb` | Contaminantes probables (series de siliconas, masas conocidas) y agrupación de isótopos, aductos y dímeros en compuestos | Ejecutado: 2435 features → 1331 compuestos → 1153 sin contaminantes probables |
+| `10_ciclo_ST001199.ipynb` | Señal por muestra, normalización, PCA, compuestos que cambian (ANOVA) y que oscilan (cosinor), hora del máximo; contaminantes como control negativo | Probado solo con una matriz sintética |
 
 ## Puesta en marcha
 
