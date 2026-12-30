@@ -12,7 +12,8 @@ Los datos se guardan en `datos/`, que no se sube al repositorio.
 
 | Cuaderno | Qué hace | Estado |
 |---|---|---|
-| `01_diseno_ST001199.ipynb` | Baja la ficha del estudio, construye la hoja de muestras y comprueba el diseño | Escrito, sin ejecutar con la ficha real |
+| `01_diseno_ST001199.ipynb` | Baja la ficha del estudio, construye la hoja de muestras y comprueba el diseño | Ejecutado: 83 inyecciones (70 muestras, 13 QC), 24 tiempos |
+| `02_brutos_ST001199.ipynb` | Inventario de los CDF, búsqueda de la correspondencia archivo-muestra y primer vistazo a las tres funciones de una inyección | Probado solo con CDF sintéticos |
 
 ## Puesta en marcha
 
