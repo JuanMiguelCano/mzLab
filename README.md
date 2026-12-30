@@ -27,7 +27,8 @@ Los datos se guardan en `datos/`, que no se sube al repositorio.
 | `11_anotacion_ST001199.ipynb` | Anotación por masa exacta frente a lípidos de membrana, pigmentos y quinonas esperados; apoyo por varios aductos y por orden de elución; estimación de coincidencias casuales | Ejecutado: 152 compuestos con candidato, 6 apoyados por dos aductos (MGDG); 62 % de los MGDG anotados son rítmicos |
 | `12_predecir_hora_ST001199.ipynb` | Predicción de la hora con regresión ridge, validada con réplica excluida y con tiempo excluido, y tres controles | Ejecutado: error mediano de 0,76 h (réplica excluida) y 0,81 h (tiempo excluido); 3,67 h con las horas barajadas |
 | `13_proyecto_PR000807.ipynb` | Baja las fichas de los otros cuatro estudios del proyecto (ST001195 a ST001198) y compara técnica, muestras y tiempos | Ejecutado: cinco fichas; tres estudios por GC-MS y dos por LC-MS; ST001198 trae 137 metabolitos con nombre; los tiempos coinciden (ST001195, desplazados 3 h) |
-| `14_tabla_ST001198.ipynb` | ST001198 (LC-MS/MS dirigida de la fase polar): lee la tabla de los autores y revisa tiempos, huecos, repetibilidad en los QC, metabolitos no independientes y factor común | Probado con la ficha real: 137 metabolitos, 72 muestras y 13 QC |
+| `14_tabla_ST001198.ipynb` | ST001198 (LC-MS/MS dirigida de la fase polar): lee la tabla de los autores y revisa tiempos, huecos, repetibilidad en los QC, metabolitos no independientes y factor común | Ejecutado: 137 metabolitos, 72 muestras y 13 QC; CV mediano del 21 % en los QC; cuatro familias de metabolitos no independientes |
+| `15_ciclo_ST001198.ipynb` | ST001198: prueba si se puede corregir la deriva, separa el factor común y busca ritmos de 24 h en dos escalas (por célula y relativa), con resumen por clase de metabolito | Probado con la tabla real: 69 metabolitos analizados |
 
 ## Puesta en marcha
 
