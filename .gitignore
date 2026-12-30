@@ -1,0 +1,6 @@
+datos/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+*.raw
+*.mzML
