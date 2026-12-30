@@ -18,7 +18,8 @@ Los datos se guardan en `datos/`, que no se sube al repositorio.
 | `04_primer_vistazo_ST001199.ipynb` | Lee con `Spectra` la función 01 de 6 muestras y 3 QC; mide ancho de pico, dispersión de m/z y deriva en iones de referencia | Ejecutado: picos de 5 a 22 s en la base, dispersión de m/z de 2,6 ppm, sin deriva apreciable |
 | `05_centwave_ST001199.ipynb` | Detección de picos con centWave en las mismas 9 inyecciones y comprobación frente a los iones de referencia | Ejecutado: 60 163 picos, iones de referencia 90 de 90, 6 min |
 | `06_picos_85_ST001199.ipynb` | centWave en las 85 inyecciones, fusión de picos partidos, picos y señal de los QC a lo largo de la secuencia | Ejecutado: 506 702 picos en 63 min; iones de referencia en 85 de 85; los QC pierden un 15 % de señal |
-| `07_features_ST001199.ipynb` | Alineamiento con los QC, correspondencia entre inyecciones y relleno de huecos: primera matriz de features | Probado solo con CDF sintéticos |
+| `07_features_ST001199.ipynb` | Alineamiento con los QC, correspondencia entre inyecciones y relleno de huecos: primera matriz de features | Ejecutado: 13 182 features x 85 inyecciones; huecos del 65 % al 1,7 % tras el relleno |
+| `08_control_calidad_ST001199.ipynb` | Filtro de presencia en los QC, corrección de la deriva solo donde mejora (recta o LOESS, evaluadas dejando un QC fuera) y filtro de CV | Primera versión ejecutada: 2870 features pasan presencia; LOESS en todas no mejoraba (18 % frente a 18,6 %). Versión revisada pendiente de ejecutar |
 
 ## Puesta en marcha
 
