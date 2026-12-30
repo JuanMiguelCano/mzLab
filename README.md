@@ -16,7 +16,8 @@ Los datos se guardan en `datos/`, que no se sube al repositorio.
 | `02_brutos_ST001199.ipynb` | Inventario de los CDF, búsqueda de la correspondencia archivo-muestra y primer vistazo a las tres funciones de una inyección | Ejecutado: 85 inyecciones, tres funciones, centroide; la muestra va en `experiment_title` |
 | `03_inyecciones_ST001199.ipynb` | Hoja de inyecciones: une archivo, muestra, hora y tiempo; revisa repetidos, muestras 68-69 y aleatorización | Ejecutado: 85 inyecciones (72 muestras, 13 QC); tiempo 0 = 07:00 |
 | `04_primer_vistazo_ST001199.ipynb` | Lee con `Spectra` la función 01 de 6 muestras y 3 QC; mide ancho de pico, dispersión de m/z y deriva en iones de referencia | Ejecutado: picos de 5 a 22 s en la base, dispersión de m/z de 2,6 ppm, sin deriva apreciable |
-| `05_centwave_ST001199.ipynb` | Detección de picos con centWave en las mismas 9 inyecciones y comprobación frente a los iones de referencia | Probado solo con CDF sintéticos |
+| `05_centwave_ST001199.ipynb` | Detección de picos con centWave en las mismas 9 inyecciones y comprobación frente a los iones de referencia | Ejecutado: 60 163 picos, iones de referencia 90 de 90, 6 min |
+| `06_picos_85_ST001199.ipynb` | centWave en las 85 inyecciones, fusión de picos partidos, picos y señal de los QC a lo largo de la secuencia | Probado solo con CDF sintéticos |
 
 ## Puesta en marcha
 
